@@ -1,6 +1,8 @@
 # BarnBench-CY
 
-**A JevBench-compatible Welsh (*Cymraeg*) Typed Decision Benchmark** by [EryriLabs](https://huggingface.co/EryriLabs) ([Dwain Barnes](https://github.com/dwain-barnes)).
+**A Welsh (*Cymraeg*) adaptation of [JevBench](https://github.com/fstandhartinger/jevbench) for Typed Decision Models**, by [EryriLabs](https://huggingface.co/EryriLabs) ([Dwain Barnes](https://github.com/dwain-barnes)).
+
+> **Upstream Credit & Attribution:** `BarnBench-CY` is built directly upon **[JevBench](https://github.com/fstandhartinger/jevbench)** (*JevBench by [Benchmark Heaven](https://benchmarkheaven.com/jev-models)*), created by **[Florian Standhartinger](https://github.com/fstandhartinger)** and contributors (MIT License). All evaluation logic, calibration metrics, and CLI adapters come from the unmodified JevBench harness, and the Welsh decision tasks in this repository are adapted from JevBench's original public MIT-licensed English decision suite. The `/v1/systemone` typed-decision wire format (`state`, `questions`, `noul` / `choice` / `score`) was originated by **[TypeSafe AI](https://docs.typesafe.ai/api)** (*Jev*). Full attribution details are in [Credits, Attribution & License](#credits-attribution--license) below.
 
 *Barn* = Judgment / Verdict / Ruling in Welsh. `BarnBench-CY` evaluates "System One" typed decision models (such as [`EryriLabs/EryriLabs-Dewis-0.6B`](https://huggingface.co/EryriLabs/EryriLabs-Dewis-0.6B) and any Jev/TypeSafe-compatible system) on structured **`noul`** (binary yes/no), **`choice`** (unordered classification), and **`score`** (ordinal rubric) tasks in Welsh — measuring **typed accuracy**, **probability calibration (Brier / 10-bin ECE)**, **ordinal MAE**, **paraphrase consistency**, **strict schema validity**, and **latency** through unmodified [`fstandhartinger/jevbench`](https://github.com/fstandhartinger/jevbench).
 
@@ -82,7 +84,12 @@ docker run --rm -v "${PWD}/datasets:/app/datasets" barnbench-cy \
 
 ---
 
-## License & Attribution
+## Credits, Attribution & License
 
-Released under the **MIT License** (see [`LICENSE`](LICENSE)).
-Upstream evaluation harness (`upstream_jevbench/jevbench/`) and public English source tasks (`original.jsonl`, `easy.jsonl`, `hard.jsonl`): Copyright (c) 2026 Florian Standhartinger and contributors ([`fstandhartinger/jevbench`](https://github.com/fstandhartinger/jevbench), MIT License). See [`upstream_jevbench/THIRD-PARTY.md`](upstream_jevbench/THIRD-PARTY.md).
+`BarnBench-CY` would not exist without the open-source work of the upstream authors below:
+
+- **Florian Standhartinger & Contributors — [JevBench](https://github.com/fstandhartinger/jevbench) ([Benchmark Heaven Leaderboard](https://benchmarkheaven.com/jev-models)):** Original creator and authors of the JevBench benchmark methodology, the unmodified Python evaluation harness (`upstream_jevbench/jevbench/`), the calibration/paraphrase scoring framework, and the original public MIT-licensed English decision tasks (`original.jsonl`, `easy.jsonl`, `hard.jsonl`) from which the Welsh tasks in `BarnBench-CY` are adapted. Copyright (c) 2026 Florian Standhartinger and contributors (MIT License). See [`upstream_jevbench/LICENSE`](upstream_jevbench/LICENSE) and [`upstream_jevbench/THIRD-PARTY.md`](upstream_jevbench/THIRD-PARTY.md).
+- **TypeSafe AI — [Jev / `/v1/systemone` API](https://docs.typesafe.ai/api):** Originators of the public typed-decision request/response wire format (`state`, `questions`, and the `noul` / `choice` / `score` primitives).
+- **EryriLabs ([Dwain Barnes](https://github.com/dwain-barnes)):** Welsh (*Cymraeg*) linguistic and cultural adaptation of the public MIT tasks (Track A Full Cymraeg and Track B Bilingual CY-state / EN-schema), SHA-256 parity auditing scripts, and Welsh model baseline evaluations.
+
+*`BarnBench-CY` is an independent open-source Welsh adaptation released under the **MIT License** (see [`LICENSE`](LICENSE)) and is not affiliated with or endorsed by Benchmark Heaven or TypeSafe AI.*

@@ -1,0 +1,52 @@
+{
+  "benchmark": "BarnBench-CY",
+  "version": "1.0-core",
+  "protocol": "jevbench::v1.2-compatible",
+  "license": "MIT",
+  "upstream": "fstandhartinger/jevbench",
+  "audit": {
+    "total_units": 201,
+    "empty_units": 0,
+    "csv_json_mismatches": 0,
+    "paraphrase_pairs_checked": 36,
+    "identical_paraphrase_pairs": 0
+  },
+  "splits": [
+    {
+      "name": "original_cy",
+      "track": "full_cymraeg",
+      "path": "datasets/public/original_cy.jsonl",
+      "n": 72,
+      "sha256": "2978deb005d3881e24fa99970f1fd8c4e8a4d4dbdc0fc5daa11e7896d6bdc60a",
+      "canonical_sha256": "b6c733cf7c2c699760d0c6d8384a2d23dedbb41de2d4d321854baf3c212ee45c",
+      "license": "MIT"
+    },
+    {
+      "name": "easy_cy",
+      "track": "full_cymraeg",
+      "path": "datasets/public/easy_cy.jsonl",
+      "n": 48,
+      "sha256": "d52b01834a5eaf0e85f0d41da73d11d172be64bca3555bbd3eb57d626eb03725",
+      "canonical_sha256": "72b936b18b6e5e33a85f04397fa878332da2d41e7a0c4a18cdb319da95d1eb39",
+      "license": "MIT"
+    },
+    {
+      "name": "original_cy_en_schema",
+      "track": "bilingual_dev_en_schema",
+      "path": "datasets/public/original_cy_en_schema.jsonl",
+      "n": 72,
+      "sha256": "709ab7a77d7f3ef6ee76d5b7dd561291a9f92014a9f7754adb561a5fddab3b40",
+      "canonical_sha256": "1b3e24c824c4c10ea5aaae295192d866a8696bd81fe02519b165878bff34fe5b",
+      "license": "MIT"
+    },
+    {
+      "name": "easy_cy_en_schema",
+      "track": "bilingual_dev_en_schema",
+      "path": "datasets/public/easy_cy_en_schema.jsonl",
+      "n": 48,
+      "sha256": "58c0200a970e243d40c59e8222eae92014d8932b792a9aa7de926705d10c90f1",
+      "canonical_sha256": "596dd8bd11b94f0ff251550bbdc15d228136196e09e766ff8bfdd07c7605225e",
+      "license": "MIT"
+    }
+  ]
+}

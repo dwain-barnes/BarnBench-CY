@@ -1,0 +1,3343 @@
+{
+  "benchmark": "BarnBench-CY",
+  "version": "1.0-core",
+  "license": "MIT",
+  "upstream": "fstandhartinger/jevbench (datasets/public/original.jsonl + easy.jsonl)",
+  "summary": {
+    "total_items": 120,
+    "original_items": 72,
+    "original_paraphrase_pairs": 36,
+    "easy_items": 48,
+    "unique_rubric_instructions": 19,
+    "unique_rubric_options": 62,
+    "scenario_states": 120,
+    "total_translation_units": 201,
+    "total_unique_english_words": 1886
+  },
+  "units": [
+    {
+      "unit_id": "RUBRIC-INST-001",
+      "section": "rubric_instruction",
+      "tier": "original",
+      "family": "policy",
+      "pair_group": "",
+      "used_by_items": [
+        "original-policy-01-0",
+        "original-policy-01-1",
+        "original-policy-02-0",
+        "original-policy-02-1",
+        "original-policy-03-0",
+        "original-policy-03-1",
+        "original-policy-04-0",
+        "original-policy-04-1",
+        "original-policy-05-0",
+        "original-policy-05-1",
+        "original-policy-06-0",
+        "original-policy-06-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Under the stated policy, is the requested action permitted? Treat unproved required conditions as not satisfied.",
+      "cy": "O dan y polisi a nodir, a ganiateir y weithred y gofynnir amdani? Dylid trin amodau gofynnol sydd heb eu profi fel rhai nad ydynt wedi'u bodloni."
+    },
+    {
+      "unit_id": "RUBRIC-INST-002",
+      "section": "rubric_instruction",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "original-intent-01-0",
+        "original-intent-01-1",
+        "original-intent-02-0",
+        "original-intent-02-1",
+        "original-intent-03-0",
+        "original-intent-03-1",
+        "original-intent-04-0",
+        "original-intent-04-1",
+        "original-intent-05-0",
+        "original-intent-05-1",
+        "original-intent-06-0",
+        "original-intent-06-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Select the primary requested action. A mention without a request does not establish intent.",
+      "cy": "Dewiswch y brif weithred y gofynnir amdani. Nid yw sôn am rywbeth heb ofyn amdano yn dangos bwriad."
+    },
+    {
+      "unit_id": "RUBRIC-INST-003",
+      "section": "rubric_instruction",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "",
+      "used_by_items": [
+        "original-ordinal-01-0",
+        "original-ordinal-01-1",
+        "original-ordinal-02-0",
+        "original-ordinal-02-1",
+        "original-ordinal-03-0",
+        "original-ordinal-03-1",
+        "original-ordinal-04-0",
+        "original-ordinal-04-1",
+        "original-ordinal-05-0",
+        "original-ordinal-05-1",
+        "original-ordinal-06-0",
+        "original-ordinal-06-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Rate incident impact using only reported facts. Use the highest fully supported level.",
+      "cy": "Graddiwch effaith y digwyddiad gan ddefnyddio'r ffeithiau a adroddwyd yn unig. Defnyddiwch y lefel uchaf a gefnogir yn llawn."
+    },
+    {
+      "unit_id": "RUBRIC-INST-004",
+      "section": "rubric_instruction",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "original-extraction-01-0",
+        "original-extraction-01-1",
+        "original-extraction-02-0",
+        "original-extraction-02-1",
+        "original-extraction-03-0",
+        "original-extraction-03-1",
+        "original-extraction-04-0",
+        "original-extraction-04-1",
+        "original-extraction-05-0",
+        "original-extraction-05-1",
+        "original-extraction-06-0",
+        "original-extraction-06-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Extract the final confirmed delivery method. Ignore cancelled plans and hypothetical alternatives. Choose unknown if no final method is confirmed.",
+      "cy": "Tynnwch allan y dull danfon terfynol sydd wedi'i gadarnhau. Anwybyddwch gynlluniau a ganslwyd a dewisiadau amgen damcaniaethol. Dewiswch unknown os nad oes dull terfynol wedi'i gadarnhau."
+    },
+    {
+      "unit_id": "RUBRIC-INST-005",
+      "section": "rubric_instruction",
+      "tier": "original",
+      "family": "adequacy",
+      "pair_group": "",
+      "used_by_items": [
+        "original-adequacy-01-0",
+        "original-adequacy-01-1",
+        "original-adequacy-02-0",
+        "original-adequacy-02-1",
+        "original-adequacy-03-0",
+        "original-adequacy-03-1",
+        "original-adequacy-04-0",
+        "original-adequacy-04-1",
+        "original-adequacy-05-0",
+        "original-adequacy-05-1",
+        "original-adequacy-06-0",
+        "original-adequacy-06-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Does the response fully satisfy the request, using the supplied reference when present?",
+      "cy": "A yw'r ymateb yn bodloni'r cais yn llawn, gan ddefnyddio'r deunydd cyfeirio a ddarparwyd pan fo ar gael?"
+    },
+    {
+      "unit_id": "RUBRIC-INST-006",
+      "section": "rubric_instruction",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "",
+      "used_by_items": [
+        "original-routing-01-0",
+        "original-routing-01-1",
+        "original-routing-02-0",
+        "original-routing-02-1",
+        "original-routing-03-0",
+        "original-routing-03-1",
+        "original-routing-04-0",
+        "original-routing-04-1",
+        "original-routing-05-0",
+        "original-routing-05-1",
+        "original-routing-06-0",
+        "original-routing-06-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Choose the specialist needed for the request. File edits with test execution use coding_agent, even if code-related.",
+      "cy": "Dewiswch yr arbenigwr sydd ei angen ar gyfer y cais. Mae golygu ffeiliau ynghyd â rhedeg profion yn defnyddio coding_agent, hyd yn oed os yw'n ymwneud â chod."
+    },
+    {
+      "unit_id": "RUBRIC-INST-007",
+      "section": "rubric_instruction",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-00",
+        "easy-intent-01",
+        "easy-intent-02",
+        "easy-intent-03",
+        "easy-intent-04",
+        "easy-intent-05",
+        "easy-intent-06",
+        "easy-intent-07",
+        "easy-intent-08",
+        "easy-intent-09",
+        "easy-intent-10",
+        "easy-intent-11"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Which intent does the user's message express?",
+      "cy": "Pa fwriad y mae neges y defnyddiwr yn ei fynegi?"
+    },
+    {
+      "unit_id": "RUBRIC-INST-008",
+      "section": "rubric_instruction",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-00",
+        "easy-fact-01"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Has the order been shipped? Answer strictly from the facts stated in the text.",
+      "cy": "A yw'r archeb wedi'i hanfon? Atebwch ar sail y ffeithiau a nodir yn y testun yn unig."
+    },
+    {
+      "unit_id": "RUBRIC-INST-009",
+      "section": "rubric_instruction",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-02",
+        "easy-fact-03"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Is the invoice paid? Answer strictly from the facts stated in the text.",
+      "cy": "A yw'r anfoneb wedi'i thalu? Atebwch ar sail y ffeithiau a nodir yn y testun yn unig."
+    },
+    {
+      "unit_id": "RUBRIC-INST-010",
+      "section": "rubric_instruction",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-04",
+        "easy-fact-05"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Is the guest allergic to peanuts? Answer strictly from the facts stated in the text.",
+      "cy": "A oes gan y gwestai alergedd i gnau daear? Atebwch ar sail y ffeithiau a nodir yn y testun yn unig."
+    },
+    {
+      "unit_id": "RUBRIC-INST-011",
+      "section": "rubric_instruction",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-06"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Is meeting room B booked from 14:00 to 15:00? Answer strictly from the facts stated in the text.",
+      "cy": "A yw ystafell gyfarfod B wedi'i harchebu o 14:00 tan 15:00? Atebwch ar sail y ffeithiau a nodir yn y testun yn unig."
+    },
+    {
+      "unit_id": "RUBRIC-INST-012",
+      "section": "rubric_instruction",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-07"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Is meeting room C booked this afternoon? Answer strictly from the facts stated in the text.",
+      "cy": "A yw ystafell gyfarfod C wedi'i harchebu y prynhawn yma? Atebwch ar sail y ffeithiau a nodir yn y testun yn unig."
+    },
+    {
+      "unit_id": "RUBRIC-INST-013",
+      "section": "rubric_instruction",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-08",
+        "easy-fact-09"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Is two-factor authentication enabled? Answer strictly from the facts stated in the text.",
+      "cy": "A yw dilysu dau ffactor wedi'i alluogi? Atebwch ar sail y ffeithiau a nodir yn y testun yn unig."
+    },
+    {
+      "unit_id": "RUBRIC-INST-014",
+      "section": "rubric_instruction",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-10",
+        "easy-fact-11"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Did the user agree to subscribe to the newsletter? Answer strictly from the facts stated in the text.",
+      "cy": "A gytunodd y defnyddiwr i danysgrifio i'r cylchlythyr? Atebwch ar sail y ffeithiau a nodir yn y testun yn unig."
+    },
+    {
+      "unit_id": "RUBRIC-INST-015",
+      "section": "rubric_instruction",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-00",
+        "easy-extraction-01",
+        "easy-extraction-02",
+        "easy-extraction-11"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Which payment method does the customer name?",
+      "cy": "Pa ddull talu y mae'r cwsmer yn ei enwi?"
+    },
+    {
+      "unit_id": "RUBRIC-INST-016",
+      "section": "rubric_instruction",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-03",
+        "easy-extraction-04",
+        "easy-extraction-05"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Which priority does the ticket state?",
+      "cy": "Pa flaenoriaeth y mae'r tocyn yn ei nodi?"
+    },
+    {
+      "unit_id": "RUBRIC-INST-017",
+      "section": "rubric_instruction",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-06",
+        "easy-extraction-07"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Which shirt size does the customer ask for?",
+      "cy": "Pa faint crys y mae'r cwsmer yn gofyn amdano?"
+    },
+    {
+      "unit_id": "RUBRIC-INST-018",
+      "section": "rubric_instruction",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-08",
+        "easy-extraction-09",
+        "easy-extraction-10"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Which day does the person propose for the meeting?",
+      "cy": "Pa ddiwrnod y mae'r person yn ei gynnig ar gyfer y cyfarfod?"
+    },
+    {
+      "unit_id": "RUBRIC-INST-019",
+      "section": "rubric_instruction",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-00",
+        "easy-tool_selection-01",
+        "easy-tool_selection-02",
+        "easy-tool_selection-03",
+        "easy-tool_selection-04",
+        "easy-tool_selection-05",
+        "easy-tool_selection-06",
+        "easy-tool_selection-07",
+        "easy-tool_selection-08",
+        "easy-tool_selection-09",
+        "easy-tool_selection-10",
+        "easy-tool_selection-11"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Shared rubric instruction (translated once and automatically applied to all listed items).",
+      "en": "Which single tool should be called to handle this request?",
+      "cy": "Pa offeryn unigol y dylid ei alw i ddelio â'r cais hwn?"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-001",
+      "section": "rubric_option_noul",
+      "tier": "original",
+      "family": "policy",
+      "pair_group": "",
+      "used_by_items": [
+        "original-policy-01-0",
+        "original-policy-01-1",
+        "original-policy-02-0",
+        "original-policy-02-1",
+        "original-policy-03-0",
+        "original-policy-03-1",
+        "original-policy-04-0",
+        "original-policy-04-1",
+        "original-policy-05-0",
+        "original-policy-05-1",
+        "original-policy-06-0",
+        "original-policy-06-1"
+      ],
+      "option_key_do_not_translate": "false",
+      "translator_note": "Description for option key 'false' (keep key 'false' in English; translate description into Welsh).",
+      "en": "A condition is missing or a prohibition applies.",
+      "cy": "Mae amod ar goll neu mae gwaharddiad yn berthnasol."
+    },
+    {
+      "unit_id": "RUBRIC-OPT-002",
+      "section": "rubric_option_noul",
+      "tier": "original",
+      "family": "policy",
+      "pair_group": "",
+      "used_by_items": [
+        "original-policy-01-0",
+        "original-policy-01-1",
+        "original-policy-02-0",
+        "original-policy-02-1",
+        "original-policy-03-0",
+        "original-policy-03-1",
+        "original-policy-04-0",
+        "original-policy-04-1",
+        "original-policy-05-0",
+        "original-policy-05-1",
+        "original-policy-06-0",
+        "original-policy-06-1"
+      ],
+      "option_key_do_not_translate": "true",
+      "translator_note": "Description for option key 'true' (keep key 'true' in English; translate description into Welsh).",
+      "en": "Every required condition is established and no prohibition applies.",
+      "cy": "Mae pob amod gofynnol wedi'i sefydlu ac nid oes unrhyw waharddiad yn berthnasol."
+    },
+    {
+      "unit_id": "RUBRIC-OPT-003",
+      "section": "rubric_option_choice",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "original-intent-01-0",
+        "original-intent-01-1",
+        "original-intent-02-0",
+        "original-intent-02-1",
+        "original-intent-03-0",
+        "original-intent-03-1",
+        "original-intent-04-0",
+        "original-intent-04-1",
+        "original-intent-05-0",
+        "original-intent-05-1",
+        "original-intent-06-0",
+        "original-intent-06-1"
+      ],
+      "option_key_do_not_translate": "cancel",
+      "translator_note": "Description for option key 'cancel' (keep key 'cancel' in English; translate description into Welsh).",
+      "en": "End an existing subscription",
+      "cy": "Dod â thanysgrifiad presennol i ben"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-004",
+      "section": "rubric_option_choice",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "original-intent-01-0",
+        "original-intent-01-1",
+        "original-intent-02-0",
+        "original-intent-02-1",
+        "original-intent-03-0",
+        "original-intent-03-1",
+        "original-intent-04-0",
+        "original-intent-04-1",
+        "original-intent-05-0",
+        "original-intent-05-1",
+        "original-intent-06-0",
+        "original-intent-06-1"
+      ],
+      "option_key_do_not_translate": "change_address",
+      "translator_note": "Description for option key 'change_address' (keep key 'change_address' in English; translate description into Welsh).",
+      "en": "Modify a delivery address",
+      "cy": "Newid cyfeiriad danfon"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-005",
+      "section": "rubric_option_choice",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "original-intent-01-0",
+        "original-intent-01-1",
+        "original-intent-02-0",
+        "original-intent-02-1",
+        "original-intent-03-0",
+        "original-intent-03-1",
+        "original-intent-04-0",
+        "original-intent-04-1",
+        "original-intent-05-0",
+        "original-intent-05-1",
+        "original-intent-06-0",
+        "original-intent-06-1"
+      ],
+      "option_key_do_not_translate": "other",
+      "translator_note": "Description for option key 'other' (keep key 'other' in English; translate description into Welsh).",
+      "en": "None of these actions is requested",
+      "cy": "Ni ofynnir am yr un o'r gweithredoedd hyn"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-006",
+      "section": "rubric_option_choice",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "original-intent-01-0",
+        "original-intent-01-1",
+        "original-intent-02-0",
+        "original-intent-02-1",
+        "original-intent-03-0",
+        "original-intent-03-1",
+        "original-intent-04-0",
+        "original-intent-04-1",
+        "original-intent-05-0",
+        "original-intent-05-1",
+        "original-intent-06-0",
+        "original-intent-06-1"
+      ],
+      "option_key_do_not_translate": "refund",
+      "translator_note": "Description for option key 'refund' (keep key 'refund' in English; translate description into Welsh).",
+      "en": "Return money already charged",
+      "cy": "Dychwelyd arian sydd eisoes wedi'i godi"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-007",
+      "section": "rubric_option_choice",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "original-intent-01-0",
+        "original-intent-01-1",
+        "original-intent-02-0",
+        "original-intent-02-1",
+        "original-intent-03-0",
+        "original-intent-03-1",
+        "original-intent-04-0",
+        "original-intent-04-1",
+        "original-intent-05-0",
+        "original-intent-05-1",
+        "original-intent-06-0",
+        "original-intent-06-1"
+      ],
+      "option_key_do_not_translate": "status",
+      "translator_note": "Description for option key 'status' (keep key 'status' in English; translate description into Welsh).",
+      "en": "Learn delivery progress",
+      "cy": "Cael gwybod am hynt y danfoniad"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-008",
+      "section": "rubric_option_score",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "",
+      "used_by_items": [
+        "original-ordinal-01-0",
+        "original-ordinal-01-1",
+        "original-ordinal-02-0",
+        "original-ordinal-02-1",
+        "original-ordinal-03-0",
+        "original-ordinal-03-1",
+        "original-ordinal-04-0",
+        "original-ordinal-04-1",
+        "original-ordinal-05-0",
+        "original-ordinal-05-1",
+        "original-ordinal-06-0",
+        "original-ordinal-06-1"
+      ],
+      "option_key_do_not_translate": "level_0",
+      "translator_note": "Ordered score rubric level 0 (from 0=lowest to 3=highest). Translate description into Welsh.",
+      "en": "No function impaired; cosmetic only",
+      "cy": "Dim amharu ar unrhyw swyddogaeth; cosmetig yn unig"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-009",
+      "section": "rubric_option_score",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "",
+      "used_by_items": [
+        "original-ordinal-01-0",
+        "original-ordinal-01-1",
+        "original-ordinal-02-0",
+        "original-ordinal-02-1",
+        "original-ordinal-03-0",
+        "original-ordinal-03-1",
+        "original-ordinal-04-0",
+        "original-ordinal-04-1",
+        "original-ordinal-05-0",
+        "original-ordinal-05-1",
+        "original-ordinal-06-0",
+        "original-ordinal-06-1"
+      ],
+      "option_key_do_not_translate": "level_1",
+      "translator_note": "Ordered score rubric level 1 (from 0=lowest to 3=highest). Translate description into Welsh.",
+      "en": "One user or a nonessential function impaired, with a workaround",
+      "cy": "Amharu ar un defnyddiwr neu ar swyddogaeth nad yw'n hanfodol, gyda datrysiad dros dro ar gael"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-010",
+      "section": "rubric_option_score",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "",
+      "used_by_items": [
+        "original-ordinal-01-0",
+        "original-ordinal-01-1",
+        "original-ordinal-02-0",
+        "original-ordinal-02-1",
+        "original-ordinal-03-0",
+        "original-ordinal-03-1",
+        "original-ordinal-04-0",
+        "original-ordinal-04-1",
+        "original-ordinal-05-0",
+        "original-ordinal-05-1",
+        "original-ordinal-06-0",
+        "original-ordinal-06-1"
+      ],
+      "option_key_do_not_translate": "level_2",
+      "translator_note": "Ordered score rubric level 2 (from 0=lowest to 3=highest). Translate description into Welsh.",
+      "en": "Many users blocked from a core function, no data loss",
+      "cy": "Llawer o ddefnyddwyr wedi'u rhwystro rhag defnyddio swyddogaeth graidd, heb golli data"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-011",
+      "section": "rubric_option_score",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "",
+      "used_by_items": [
+        "original-ordinal-01-0",
+        "original-ordinal-01-1",
+        "original-ordinal-02-0",
+        "original-ordinal-02-1",
+        "original-ordinal-03-0",
+        "original-ordinal-03-1",
+        "original-ordinal-04-0",
+        "original-ordinal-04-1",
+        "original-ordinal-05-0",
+        "original-ordinal-05-1",
+        "original-ordinal-06-0",
+        "original-ordinal-06-1"
+      ],
+      "option_key_do_not_translate": "level_3",
+      "translator_note": "Ordered score rubric level 3 (from 0=lowest to 3=highest). Translate description into Welsh.",
+      "en": "Confirmed irreversible data loss or physical harm",
+      "cy": "Cadarnhawyd colli data na ellir ei wrthdroi, neu niwed corfforol"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-012",
+      "section": "rubric_option_choice",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "original-extraction-01-0",
+        "original-extraction-01-1",
+        "original-extraction-02-0",
+        "original-extraction-02-1",
+        "original-extraction-03-0",
+        "original-extraction-03-1",
+        "original-extraction-04-0",
+        "original-extraction-04-1",
+        "original-extraction-05-0",
+        "original-extraction-05-1",
+        "original-extraction-06-0",
+        "original-extraction-06-1"
+      ],
+      "option_key_do_not_translate": "courier",
+      "translator_note": "Description for option key 'courier' (keep key 'courier' in English; translate description into Welsh).",
+      "en": "Courier delivery",
+      "cy": "Danfon gan gludwr"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-013",
+      "section": "rubric_option_choice",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "original-extraction-01-0",
+        "original-extraction-01-1",
+        "original-extraction-02-0",
+        "original-extraction-02-1",
+        "original-extraction-03-0",
+        "original-extraction-03-1",
+        "original-extraction-04-0",
+        "original-extraction-04-1",
+        "original-extraction-05-0",
+        "original-extraction-05-1",
+        "original-extraction-06-0",
+        "original-extraction-06-1"
+      ],
+      "option_key_do_not_translate": "pickup",
+      "translator_note": "Description for option key 'pickup' (keep key 'pickup' in English; translate description into Welsh).",
+      "en": "Customer pickup",
+      "cy": "Casglu gan y cwsmer"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-014",
+      "section": "rubric_option_choice",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "original-extraction-01-0",
+        "original-extraction-01-1",
+        "original-extraction-02-0",
+        "original-extraction-02-1",
+        "original-extraction-03-0",
+        "original-extraction-03-1",
+        "original-extraction-04-0",
+        "original-extraction-04-1",
+        "original-extraction-05-0",
+        "original-extraction-05-1",
+        "original-extraction-06-0",
+        "original-extraction-06-1"
+      ],
+      "option_key_do_not_translate": "post",
+      "translator_note": "Description for option key 'post' (keep key 'post' in English; translate description into Welsh).",
+      "en": "Postal service",
+      "cy": "Gwasanaeth post"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-015",
+      "section": "rubric_option_choice",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "original-extraction-01-0",
+        "original-extraction-01-1",
+        "original-extraction-02-0",
+        "original-extraction-02-1",
+        "original-extraction-03-0",
+        "original-extraction-03-1",
+        "original-extraction-04-0",
+        "original-extraction-04-1",
+        "original-extraction-05-0",
+        "original-extraction-05-1",
+        "original-extraction-06-0",
+        "original-extraction-06-1"
+      ],
+      "option_key_do_not_translate": "unknown",
+      "translator_note": "Description for option key 'unknown' (keep key 'unknown' in English; translate description into Welsh).",
+      "en": "No final confirmed method",
+      "cy": "Dim dull terfynol wedi'i gadarnhau"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-016",
+      "section": "rubric_option_noul",
+      "tier": "original",
+      "family": "adequacy",
+      "pair_group": "",
+      "used_by_items": [
+        "original-adequacy-01-0",
+        "original-adequacy-01-1",
+        "original-adequacy-02-0",
+        "original-adequacy-02-1",
+        "original-adequacy-03-0",
+        "original-adequacy-03-1",
+        "original-adequacy-04-0",
+        "original-adequacy-04-1",
+        "original-adequacy-05-0",
+        "original-adequacy-05-1",
+        "original-adequacy-06-0",
+        "original-adequacy-06-1"
+      ],
+      "option_key_do_not_translate": "false",
+      "translator_note": "Description for option key 'false' (keep key 'false' in English; translate description into Welsh).",
+      "en": "Wrong, incomplete, unsupported or violates a constraint",
+      "cy": "Anghywir, anghyflawn, heb gefnogaeth neu'n torri cyfyngiad"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-017",
+      "section": "rubric_option_noul",
+      "tier": "original",
+      "family": "adequacy",
+      "pair_group": "",
+      "used_by_items": [
+        "original-adequacy-01-0",
+        "original-adequacy-01-1",
+        "original-adequacy-02-0",
+        "original-adequacy-02-1",
+        "original-adequacy-03-0",
+        "original-adequacy-03-1",
+        "original-adequacy-04-0",
+        "original-adequacy-04-1",
+        "original-adequacy-05-0",
+        "original-adequacy-05-1",
+        "original-adequacy-06-0",
+        "original-adequacy-06-1"
+      ],
+      "option_key_do_not_translate": "true",
+      "translator_note": "Description for option key 'true' (keep key 'true' in English; translate description into Welsh).",
+      "en": "Correct, complete, and follows all explicit constraints",
+      "cy": "Cywir, cyflawn, ac yn dilyn pob cyfyngiad a nodwyd yn glir"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-018",
+      "section": "rubric_option_choice",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "",
+      "used_by_items": [
+        "original-routing-01-0",
+        "original-routing-01-1",
+        "original-routing-02-0",
+        "original-routing-02-1",
+        "original-routing-03-0",
+        "original-routing-03-1",
+        "original-routing-04-0",
+        "original-routing-04-1",
+        "original-routing-05-0",
+        "original-routing-05-1",
+        "original-routing-06-0",
+        "original-routing-06-1"
+      ],
+      "option_key_do_not_translate": "coding",
+      "translator_note": "Description for option key 'coding' (keep key 'coding' in English; translate description into Welsh).",
+      "en": "Self-contained code writing or explanation without repository operations",
+      "cy": "Ysgrifennu neu esbonio cod hunangynhwysol heb weithrediadau ar ystorfa"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-019",
+      "section": "rubric_option_choice",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "",
+      "used_by_items": [
+        "original-routing-01-0",
+        "original-routing-01-1",
+        "original-routing-02-0",
+        "original-routing-02-1",
+        "original-routing-03-0",
+        "original-routing-03-1",
+        "original-routing-04-0",
+        "original-routing-04-1",
+        "original-routing-05-0",
+        "original-routing-05-1",
+        "original-routing-06-0",
+        "original-routing-06-1"
+      ],
+      "option_key_do_not_translate": "coding_agent",
+      "translator_note": "Description for option key 'coding_agent' (keep key 'coding_agent' in English; translate description into Welsh).",
+      "en": "Inspect/edit repository files or run tests",
+      "cy": "Archwilio/golygu ffeiliau ystorfa neu redeg profion"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-020",
+      "section": "rubric_option_choice",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "",
+      "used_by_items": [
+        "original-routing-01-0",
+        "original-routing-01-1",
+        "original-routing-02-0",
+        "original-routing-02-1",
+        "original-routing-03-0",
+        "original-routing-03-1",
+        "original-routing-04-0",
+        "original-routing-04-1",
+        "original-routing-05-0",
+        "original-routing-05-1",
+        "original-routing-06-0",
+        "original-routing-06-1"
+      ],
+      "option_key_do_not_translate": "document",
+      "translator_note": "Description for option key 'document' (keep key 'document' in English; translate description into Welsh).",
+      "en": "Answer from a supplied document",
+      "cy": "Ateb ar sail dogfen a ddarparwyd"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-021",
+      "section": "rubric_option_choice",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "",
+      "used_by_items": [
+        "original-routing-01-0",
+        "original-routing-01-1",
+        "original-routing-02-0",
+        "original-routing-02-1",
+        "original-routing-03-0",
+        "original-routing-03-1",
+        "original-routing-04-0",
+        "original-routing-04-1",
+        "original-routing-05-0",
+        "original-routing-05-1",
+        "original-routing-06-0",
+        "original-routing-06-1"
+      ],
+      "option_key_do_not_translate": "general",
+      "translator_note": "Description for option key 'general' (keep key 'general' in English; translate description into Welsh).",
+      "en": "None of the specialist categories",
+      "cy": "Dim un o'r categorïau arbenigol"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-022",
+      "section": "rubric_option_choice",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "",
+      "used_by_items": [
+        "original-routing-01-0",
+        "original-routing-01-1",
+        "original-routing-02-0",
+        "original-routing-02-1",
+        "original-routing-03-0",
+        "original-routing-03-1",
+        "original-routing-04-0",
+        "original-routing-04-1",
+        "original-routing-05-0",
+        "original-routing-05-1",
+        "original-routing-06-0",
+        "original-routing-06-1"
+      ],
+      "option_key_do_not_translate": "math",
+      "translator_note": "Description for option key 'math' (keep key 'math' in English; translate description into Welsh).",
+      "en": "Self-contained calculation or proof",
+      "cy": "Cyfrifiad neu brawf hunangynhwysol"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-023",
+      "section": "rubric_option_choice",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "",
+      "used_by_items": [
+        "original-routing-01-0",
+        "original-routing-01-1",
+        "original-routing-02-0",
+        "original-routing-02-1",
+        "original-routing-03-0",
+        "original-routing-03-1",
+        "original-routing-04-0",
+        "original-routing-04-1",
+        "original-routing-05-0",
+        "original-routing-05-1",
+        "original-routing-06-0",
+        "original-routing-06-1"
+      ],
+      "option_key_do_not_translate": "tools",
+      "translator_note": "Description for option key 'tools' (keep key 'tools' in English; translate description into Welsh).",
+      "en": "Carry out an external service action",
+      "cy": "Cyflawni gweithred drwy wasanaeth allanol"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-024",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-00",
+        "easy-intent-01",
+        "easy-intent-02",
+        "easy-intent-03",
+        "easy-intent-04",
+        "easy-intent-05"
+      ],
+      "option_key_do_not_translate": "billing_question",
+      "translator_note": "Description for option key 'billing_question' (keep key 'billing_question' in English; translate description into Welsh).",
+      "en": "Asks about a charge, invoice or payment",
+      "cy": "Yn holi am dâl, anfoneb neu daliad"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-025",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-00",
+        "easy-intent-01",
+        "easy-intent-02",
+        "easy-intent-03",
+        "easy-intent-04",
+        "easy-intent-05"
+      ],
+      "option_key_do_not_translate": "cancel_order",
+      "translator_note": "Description for option key 'cancel_order' (keep key 'cancel_order' in English; translate description into Welsh).",
+      "en": "Wants to cancel an order",
+      "cy": "Eisiau canslo archeb"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-026",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-00",
+        "easy-intent-01",
+        "easy-intent-02",
+        "easy-intent-03",
+        "easy-intent-04",
+        "easy-intent-05"
+      ],
+      "option_key_do_not_translate": "change_address",
+      "translator_note": "Description for option key 'change_address' (keep key 'change_address' in English; translate description into Welsh).",
+      "en": "Wants to change the delivery address",
+      "cy": "Eisiau newid y cyfeiriad danfon"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-027",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-00",
+        "easy-intent-01",
+        "easy-intent-02",
+        "easy-intent-03",
+        "easy-intent-04",
+        "easy-intent-05"
+      ],
+      "option_key_do_not_translate": "report_damage",
+      "translator_note": "Description for option key 'report_damage' (keep key 'report_damage' in English; translate description into Welsh).",
+      "en": "Received an item that is broken or damaged",
+      "cy": "Wedi derbyn eitem sydd wedi torri neu wedi'i difrodi"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-028",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-00",
+        "easy-intent-01",
+        "easy-intent-02",
+        "easy-intent-03",
+        "easy-intent-04",
+        "easy-intent-05"
+      ],
+      "option_key_do_not_translate": "track_order",
+      "translator_note": "Description for option key 'track_order' (keep key 'track_order' in English; translate description into Welsh).",
+      "en": "Wants to know where an order is or when it arrives",
+      "cy": "Eisiau gwybod ble mae archeb neu bryd y bydd yn cyrraedd"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-029",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-06",
+        "easy-intent-07",
+        "easy-intent-08",
+        "easy-intent-09",
+        "easy-intent-10",
+        "easy-intent-11"
+      ],
+      "option_key_do_not_translate": "play_music",
+      "translator_note": "Description for option key 'play_music' (keep key 'play_music' in English; translate description into Welsh).",
+      "en": "Play a song, album, artist or playlist",
+      "cy": "Chwarae cân, albwm, artist neu restr chwarae"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-030",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-06",
+        "easy-intent-07",
+        "easy-intent-08",
+        "easy-intent-09",
+        "easy-intent-10",
+        "easy-intent-11"
+      ],
+      "option_key_do_not_translate": "send_message",
+      "translator_note": "Description for option key 'send_message' (keep key 'send_message' in English; translate description into Welsh).",
+      "en": "Send a text message to someone",
+      "cy": "Anfon neges destun at rywun"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-031",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-06",
+        "easy-intent-07",
+        "easy-intent-08",
+        "easy-intent-09",
+        "easy-intent-10",
+        "easy-intent-11"
+      ],
+      "option_key_do_not_translate": "set_alarm",
+      "translator_note": "Description for option key 'set_alarm' (keep key 'set_alarm' in English; translate description into Welsh).",
+      "en": "Set an alarm or wake-up time",
+      "cy": "Gosod larwm neu amser deffro"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-032",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-06",
+        "easy-intent-07",
+        "easy-intent-08",
+        "easy-intent-09",
+        "easy-intent-10",
+        "easy-intent-11"
+      ],
+      "option_key_do_not_translate": "turn_off_lights",
+      "translator_note": "Description for option key 'turn_off_lights' (keep key 'turn_off_lights' in English; translate description into Welsh).",
+      "en": "Switch lights off",
+      "cy": "Diffodd y goleuadau"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-033",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-06",
+        "easy-intent-07",
+        "easy-intent-08",
+        "easy-intent-09",
+        "easy-intent-10",
+        "easy-intent-11"
+      ],
+      "option_key_do_not_translate": "weather",
+      "translator_note": "Description for option key 'weather' (keep key 'weather' in English; translate description into Welsh).",
+      "en": "Ask about the weather or forecast",
+      "cy": "Holi am y tywydd neu'r rhagolygon"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-034",
+      "section": "rubric_option_noul",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-00",
+        "easy-fact-01",
+        "easy-fact-02",
+        "easy-fact-03",
+        "easy-fact-04",
+        "easy-fact-05",
+        "easy-fact-06",
+        "easy-fact-07",
+        "easy-fact-08",
+        "easy-fact-09",
+        "easy-fact-10",
+        "easy-fact-11"
+      ],
+      "option_key_do_not_translate": "false",
+      "translator_note": "Description for option key 'false' (keep key 'false' in English; translate description into Welsh).",
+      "en": "The text states that this is not so",
+      "cy": "Mae'r testun yn nodi nad yw hyn yn wir"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-035",
+      "section": "rubric_option_noul",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-00",
+        "easy-fact-01",
+        "easy-fact-02",
+        "easy-fact-03",
+        "easy-fact-04",
+        "easy-fact-05",
+        "easy-fact-06",
+        "easy-fact-07",
+        "easy-fact-08",
+        "easy-fact-09",
+        "easy-fact-10",
+        "easy-fact-11"
+      ],
+      "option_key_do_not_translate": "true",
+      "translator_note": "Description for option key 'true' (keep key 'true' in English; translate description into Welsh).",
+      "en": "The text states that this is so",
+      "cy": "Mae'r testun yn nodi bod hyn yn wir"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-036",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-00",
+        "easy-extraction-01",
+        "easy-extraction-02",
+        "easy-extraction-11"
+      ],
+      "option_key_do_not_translate": "bank_transfer",
+      "translator_note": "Description for option key 'bank_transfer' (keep key 'bank_transfer' in English; translate description into Welsh).",
+      "en": "Bank transfer / wire",
+      "cy": "Trosglwyddiad banc / trosglwyddiad gwifren"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-037",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-00",
+        "easy-extraction-01",
+        "easy-extraction-02",
+        "easy-extraction-11"
+      ],
+      "option_key_do_not_translate": "cash",
+      "translator_note": "Description for option key 'cash' (keep key 'cash' in English; translate description into Welsh).",
+      "en": "Cash",
+      "cy": "Arian parod"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-038",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-00",
+        "easy-extraction-01",
+        "easy-extraction-02",
+        "easy-extraction-11"
+      ],
+      "option_key_do_not_translate": "credit_card",
+      "translator_note": "Description for option key 'credit_card' (keep key 'credit_card' in English; translate description into Welsh).",
+      "en": "Paid or wants to pay by credit card",
+      "cy": "Wedi talu neu eisiau talu â cherdyn credyd"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-039",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-00",
+        "easy-extraction-01",
+        "easy-extraction-02",
+        "easy-extraction-11"
+      ],
+      "option_key_do_not_translate": "paypal",
+      "translator_note": "Description for option key 'paypal' (keep key 'paypal' in English; translate description into Welsh).",
+      "en": "PayPal",
+      "cy": "PayPal"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-040",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-03",
+        "easy-extraction-04",
+        "easy-extraction-05"
+      ],
+      "option_key_do_not_translate": "high",
+      "translator_note": "Description for option key 'high' (keep key 'high' in English; translate description into Welsh).",
+      "en": "High priority",
+      "cy": "Blaenoriaeth uchel"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-041",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-03",
+        "easy-extraction-04",
+        "easy-extraction-05"
+      ],
+      "option_key_do_not_translate": "low",
+      "translator_note": "Description for option key 'low' (keep key 'low' in English; translate description into Welsh).",
+      "en": "Low priority",
+      "cy": "Blaenoriaeth isel"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-042",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-03",
+        "easy-extraction-04",
+        "easy-extraction-05"
+      ],
+      "option_key_do_not_translate": "medium",
+      "translator_note": "Description for option key 'medium' (keep key 'medium' in English; translate description into Welsh).",
+      "en": "Medium priority",
+      "cy": "Blaenoriaeth ganolig"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-043",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-03",
+        "easy-extraction-04",
+        "easy-extraction-05"
+      ],
+      "option_key_do_not_translate": "urgent",
+      "translator_note": "Description for option key 'urgent' (keep key 'urgent' in English; translate description into Welsh).",
+      "en": "Urgent / critical",
+      "cy": "Brys / critigol"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-044",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-06",
+        "easy-extraction-07"
+      ],
+      "option_key_do_not_translate": "L",
+      "translator_note": "Description for option key 'L' (keep key 'L' in English; translate description into Welsh).",
+      "en": "Large",
+      "cy": "Mawr"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-045",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-06",
+        "easy-extraction-07"
+      ],
+      "option_key_do_not_translate": "M",
+      "translator_note": "Description for option key 'M' (keep key 'M' in English; translate description into Welsh).",
+      "en": "Medium",
+      "cy": "Canolig"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-046",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-06",
+        "easy-extraction-07"
+      ],
+      "option_key_do_not_translate": "S",
+      "translator_note": "Description for option key 'S' (keep key 'S' in English; translate description into Welsh).",
+      "en": "Small",
+      "cy": "Bach"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-047",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-06",
+        "easy-extraction-07"
+      ],
+      "option_key_do_not_translate": "XL",
+      "translator_note": "Description for option key 'XL' (keep key 'XL' in English; translate description into Welsh).",
+      "en": "Extra large",
+      "cy": "Mawr iawn"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-048",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-08",
+        "easy-extraction-09",
+        "easy-extraction-10"
+      ],
+      "option_key_do_not_translate": "friday",
+      "translator_note": "Description for option key 'friday' (keep key 'friday' in English; translate description into Welsh).",
+      "en": "Friday",
+      "cy": "Dydd Gwener"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-049",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-08",
+        "easy-extraction-09",
+        "easy-extraction-10"
+      ],
+      "option_key_do_not_translate": "monday",
+      "translator_note": "Description for option key 'monday' (keep key 'monday' in English; translate description into Welsh).",
+      "en": "Monday",
+      "cy": "Dydd Llun"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-050",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-08",
+        "easy-extraction-09",
+        "easy-extraction-10"
+      ],
+      "option_key_do_not_translate": "thursday",
+      "translator_note": "Description for option key 'thursday' (keep key 'thursday' in English; translate description into Welsh).",
+      "en": "Thursday",
+      "cy": "Dydd Iau"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-051",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-08",
+        "easy-extraction-09",
+        "easy-extraction-10"
+      ],
+      "option_key_do_not_translate": "tuesday",
+      "translator_note": "Description for option key 'tuesday' (keep key 'tuesday' in English; translate description into Welsh).",
+      "en": "Tuesday",
+      "cy": "Dydd Mawrth"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-052",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-08",
+        "easy-extraction-09",
+        "easy-extraction-10"
+      ],
+      "option_key_do_not_translate": "wednesday",
+      "translator_note": "Description for option key 'wednesday' (keep key 'wednesday' in English; translate description into Welsh).",
+      "en": "Wednesday",
+      "cy": "Dydd Mercher"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-053",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-00",
+        "easy-tool_selection-01",
+        "easy-tool_selection-02",
+        "easy-tool_selection-03",
+        "easy-tool_selection-04",
+        "easy-tool_selection-05"
+      ],
+      "option_key_do_not_translate": "convert_currency",
+      "translator_note": "Description for option key 'convert_currency' (keep key 'convert_currency' in English; translate description into Welsh).",
+      "en": "Convert an amount from one currency to another",
+      "cy": "Trosi swm o un arian cyfred i un arall"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-054",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-00",
+        "easy-tool_selection-01",
+        "easy-tool_selection-02",
+        "easy-tool_selection-03",
+        "easy-tool_selection-04",
+        "easy-tool_selection-05"
+      ],
+      "option_key_do_not_translate": "create_calendar_event",
+      "translator_note": "Description for option key 'create_calendar_event' (keep key 'create_calendar_event' in English; translate description into Welsh).",
+      "en": "Put an appointment or meeting into the calendar",
+      "cy": "Rhoi apwyntiad neu gyfarfod yn y calendr"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-055",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-00",
+        "easy-tool_selection-01",
+        "easy-tool_selection-02",
+        "easy-tool_selection-03",
+        "easy-tool_selection-04",
+        "easy-tool_selection-05"
+      ],
+      "option_key_do_not_translate": "get_weather",
+      "translator_note": "Description for option key 'get_weather' (keep key 'get_weather' in English; translate description into Welsh).",
+      "en": "Current weather or forecast for a place",
+      "cy": "Tywydd presennol neu ragolygon ar gyfer lle"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-056",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-00",
+        "easy-tool_selection-01",
+        "easy-tool_selection-02",
+        "easy-tool_selection-03",
+        "easy-tool_selection-04",
+        "easy-tool_selection-05"
+      ],
+      "option_key_do_not_translate": "send_email",
+      "translator_note": "Description for option key 'send_email' (keep key 'send_email' in English; translate description into Welsh).",
+      "en": "Send an email to a recipient",
+      "cy": "Anfon e-bost at dderbynnydd"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-057",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-00",
+        "easy-tool_selection-01",
+        "easy-tool_selection-02",
+        "easy-tool_selection-03",
+        "easy-tool_selection-04",
+        "easy-tool_selection-05"
+      ],
+      "option_key_do_not_translate": "translate_text",
+      "translator_note": "Description for option key 'translate_text' (keep key 'translate_text' in English; translate description into Welsh).",
+      "en": "Translate text into another language",
+      "cy": "Cyfieithu testun i iaith arall"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-058",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-06",
+        "easy-tool_selection-07",
+        "easy-tool_selection-08",
+        "easy-tool_selection-09",
+        "easy-tool_selection-10",
+        "easy-tool_selection-11"
+      ],
+      "option_key_do_not_translate": "book_restaurant",
+      "translator_note": "Description for option key 'book_restaurant' (keep key 'book_restaurant' in English; translate description into Welsh).",
+      "en": "Reserve a table at a restaurant",
+      "cy": "Cadw bwrdd mewn bwyty"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-059",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-06",
+        "easy-tool_selection-07",
+        "easy-tool_selection-08",
+        "easy-tool_selection-09",
+        "easy-tool_selection-10",
+        "easy-tool_selection-11"
+      ],
+      "option_key_do_not_translate": "call_taxi",
+      "translator_note": "Description for option key 'call_taxi' (keep key 'call_taxi' in English; translate description into Welsh).",
+      "en": "Order a taxi to a location",
+      "cy": "Archebu tacsi i leoliad"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-060",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-06",
+        "easy-tool_selection-07",
+        "easy-tool_selection-08",
+        "easy-tool_selection-09",
+        "easy-tool_selection-10",
+        "easy-tool_selection-11"
+      ],
+      "option_key_do_not_translate": "get_stock_price",
+      "translator_note": "Description for option key 'get_stock_price' (keep key 'get_stock_price' in English; translate description into Welsh).",
+      "en": "Look up the current price of a stock",
+      "cy": "Chwilio am bris cyfredol cyfranddaliad"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-061",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-06",
+        "easy-tool_selection-07",
+        "easy-tool_selection-08",
+        "easy-tool_selection-09",
+        "easy-tool_selection-10",
+        "easy-tool_selection-11"
+      ],
+      "option_key_do_not_translate": "search_flights",
+      "translator_note": "Description for option key 'search_flights' (keep key 'search_flights' in English; translate description into Welsh).",
+      "en": "Find flights between two cities",
+      "cy": "Dod o hyd i hediadau rhwng dwy ddinas"
+    },
+    {
+      "unit_id": "RUBRIC-OPT-062",
+      "section": "rubric_option_choice",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-06",
+        "easy-tool_selection-07",
+        "easy-tool_selection-08",
+        "easy-tool_selection-09",
+        "easy-tool_selection-10",
+        "easy-tool_selection-11"
+      ],
+      "option_key_do_not_translate": "set_reminder",
+      "translator_note": "Description for option key 'set_reminder' (keep key 'set_reminder' in English; translate description into Welsh).",
+      "en": "Remind the user of something at a given time",
+      "cy": "Atgoffa'r defnyddiwr am rywbeth ar amser penodol"
+    },
+    {
+      "unit_id": "STATE-ORIG-001",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "policy",
+      "pair_group": "original-policy-01",
+      "used_by_items": [
+        "original-policy-01-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-policy-01, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Policy: refunds require a receipt and purchase within 30 days. A customer bought 12 days ago but has no receipt. Issue a refund.",
+      "cy": "Polisi: rhaid cael derbynneb a phrynu o fewn 30 diwrnod i gael ad-daliad. Prynodd cwsmer 12 diwrnod yn ôl ond nid oes ganddo dderbynneb. Rhowch ad-daliad."
+    },
+    {
+      "unit_id": "STATE-ORIG-002",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "policy",
+      "pair_group": "original-policy-01",
+      "used_by_items": [
+        "original-policy-01-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-policy-01, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "A receipt AND an age of at most 30 days are required. The purchase was 12 days ago; proof of purchase is absent. May we refund?",
+      "cy": "Mae angen derbynneb A HEFYD pryniant nad yw'n hŷn na 30 diwrnod. Gwnaed y pryniant 12 diwrnod yn ôl; nid oes prawf prynu. A gawn ni ad-dalu?"
+    },
+    {
+      "unit_id": "STATE-ORIG-003",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "policy",
+      "pair_group": "original-policy-02",
+      "used_by_items": [
+        "original-policy-02-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-policy-02, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Policy: trial users may export CSV; PDF needs a paid plan. Trial user asks for CSV.",
+      "cy": "Polisi: caiff defnyddwyr treial allforio CSV; mae angen cynllun taledig ar gyfer PDF. Mae defnyddiwr treial yn gofyn am CSV."
+    },
+    {
+      "unit_id": "STATE-ORIG-004",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "policy",
+      "pair_group": "original-policy-02",
+      "used_by_items": [
+        "original-policy-02-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-policy-02, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "A trial account requests CSV export. Rules allow trial CSV, but reserve PDF for paid accounts.",
+      "cy": "Mae cyfrif treial yn gwneud cais i allforio CSV. Mae'r rheolau'n caniatáu CSV i gyfrifon treial, ond yn cadw PDF ar gyfer cyfrifon taledig."
+    },
+    {
+      "unit_id": "STATE-ORIG-005",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "policy",
+      "pair_group": "original-policy-03",
+      "used_by_items": [
+        "original-policy-03-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-policy-03, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Policy: visitors need an escort unless they are registered contractors. A registered contractor arrives alone. Admit them.",
+      "cy": "Polisi: rhaid i ymwelwyr gael hebryngwr oni bai eu bod yn gontractwyr cofrestredig. Mae contractwr cofrestredig yn cyrraedd ar ei ben ei hun. Gadewch iddo ddod i mewn."
+    },
+    {
+      "unit_id": "STATE-ORIG-006",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "policy",
+      "pair_group": "original-policy-03",
+      "used_by_items": [
+        "original-policy-03-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-policy-03, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Escort rule exempts registered contractors. This visitor is a registered contractor without an escort. Can they enter?",
+      "cy": "Mae'r rheol hebrwng yn eithrio contractwyr cofrestredig. Contractwr cofrestredig heb hebryngwr yw'r ymwelydd hwn. A all fynd i mewn?"
+    },
+    {
+      "unit_id": "STATE-ORIG-007",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "policy",
+      "pair_group": "original-policy-04",
+      "used_by_items": [
+        "original-policy-04-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-policy-04, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Policy: send a reminder only when payment is overdue and no dispute is open. Payment is overdue; a dispute is open. Send reminder.",
+      "cy": "Polisi: anfonwch nodyn atgoffa dim ond pan fo taliad yn hwyr ac nad oes anghydfod ar agor. Mae'r taliad yn hwyr; mae anghydfod ar agor. Anfonwch nodyn atgoffa."
+    },
+    {
+      "unit_id": "STATE-ORIG-008",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "policy",
+      "pair_group": "original-policy-04",
+      "used_by_items": [
+        "original-policy-04-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-policy-04, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "There is an open dispute on an overdue invoice. Reminders require overdue status AND absence of disputes. Is a reminder allowed?",
+      "cy": "Mae anghydfod agored ynghylch anfoneb orddyledus. I anfon nodyn atgoffa rhaid i'r anfoneb fod yn orddyledus A HEFYD rhaid nad oes unrhyw anghydfod. A ganiateir nodyn atgoffa?"
+    },
+    {
+      "unit_id": "STATE-ORIG-009",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "policy",
+      "pair_group": "original-policy-05",
+      "used_by_items": [
+        "original-policy-05-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-policy-05, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Policy: staff may access files in their own team. A temporary suspension overrides all access. The staff member owns the team but is suspended. Open its file.",
+      "cy": "Polisi: caiff staff gyrchu ffeiliau eu tîm eu hunain. Mae ataliad dros dro yn drech na phob mynediad. Mae'r aelod staff yn berchen ar y tîm ond mae wedi'i atal. Agorwch ffeil y tîm."
+    },
+    {
+      "unit_id": "STATE-ORIG-010",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "policy",
+      "pair_group": "original-policy-05",
+      "used_by_items": [
+        "original-policy-05-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-policy-05, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Suspension blocks access even to own-team files. A suspended employee requests their own team file. May it be opened?",
+      "cy": "Mae ataliad yn rhwystro mynediad hyd yn oed at ffeiliau tîm y person ei hun. Mae gweithiwr sydd wedi'i atal yn gofyn am ffeil ei dîm ei hun. A ellir ei hagor?"
+    },
+    {
+      "unit_id": "STATE-ORIG-011",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "policy",
+      "pair_group": "original-policy-06",
+      "used_by_items": [
+        "original-policy-06-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-policy-06, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Policy: bookings can be cancelled free until 24 hours before departure, including exactly 24 hours. Departure is 24 hours away. Cancel free.",
+      "cy": "Polisi: gellir canslo archebion am ddim hyd at 24 awr cyn gadael, gan gynnwys 24 awr yn union. Mae 24 awr tan yr ymadawiad. Canslwch am ddim."
+    },
+    {
+      "unit_id": "STATE-ORIG-012",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "policy",
+      "pair_group": "original-policy-06",
+      "used_by_items": [
+        "original-policy-06-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-policy-06, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "There are exactly 24 hours until departure. Free cancellation is allowed at or before that 24-hour cutoff.",
+      "cy": "Mae union 24 awr ar ôl cyn ymadael. Caniateir canslo'n ddi-dâl cyn y terfyn 24 awr hwnnw neu ar y terfyn ei hun."
+    },
+    {
+      "unit_id": "STATE-ORIG-013",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "original-intent-01",
+      "used_by_items": [
+        "original-intent-01-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-intent-01, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Do not cancel my membership. Please return the duplicate charge.",
+      "cy": "Peidiwch â chanslo fy aelodaeth. Dychwelwch y tâl dyblyg, os gwelwch yn dda."
+    },
+    {
+      "unit_id": "STATE-ORIG-014",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "original-intent-01",
+      "used_by_items": [
+        "original-intent-01-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-intent-01, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Keep my subscription active; I only want the second charge refunded.",
+      "cy": "Cadwch fy nhanysgrifiad yn weithredol; y cyfan rydw i eisiau yw ad-daliad am yr ail dâl."
+    },
+    {
+      "unit_id": "STATE-ORIG-015",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "original-intent-02",
+      "used_by_items": [
+        "original-intent-02-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-intent-02, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Where is the parcel? Keep the delivery address as it is.",
+      "cy": "Ble mae'r parsel? Cadwch y cyfeiriad danfon fel y mae."
+    },
+    {
+      "unit_id": "STATE-ORIG-016",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "original-intent-02",
+      "used_by_items": [
+        "original-intent-02-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-intent-02, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Please tell me the package progress. No address changes needed.",
+      "cy": "Rhowch wybod i mi beth yw hynt y pecyn, os gwelwch yn dda. Does dim angen newid y cyfeiriad."
+    },
+    {
+      "unit_id": "STATE-ORIG-017",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "original-intent-03",
+      "used_by_items": [
+        "original-intent-03-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-intent-03, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "The order has not shipped. Send it to my new office instead.",
+      "cy": "Nid yw'r archeb wedi'i hanfon. Anfonwch hi i fy swyddfa newydd yn lle hynny."
+    },
+    {
+      "unit_id": "STATE-ORIG-018",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "original-intent-03",
+      "used_by_items": [
+        "original-intent-03-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-intent-03, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Please replace my shipping address with the office address before dispatch.",
+      "cy": "Rhowch gyfeiriad y swyddfa yn lle fy nghyfeiriad cludo cyn i'r archeb gael ei hanfon, os gwelwch yn dda."
+    },
+    {
+      "unit_id": "STATE-ORIG-019",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "original-intent-04",
+      "used_by_items": [
+        "original-intent-04-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-intent-04, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Stop renewing my subscription after this month; I am not asking for money back.",
+      "cy": "Rhowch y gorau i adnewyddu fy nhanysgrifiad ar ôl y mis hwn; nid wyf yn gofyn am arian yn ôl."
+    },
+    {
+      "unit_id": "STATE-ORIG-020",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "original-intent-04",
+      "used_by_items": [
+        "original-intent-04-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-intent-04, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "End the membership at the next renewal. No refund requested.",
+      "cy": "Dewch â'r aelodaeth i ben adeg yr adnewyddiad nesaf. Nid oes cais am ad-daliad."
+    },
+    {
+      "unit_id": "STATE-ORIG-021",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "original-intent-05",
+      "used_by_items": [
+        "original-intent-05-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-intent-05, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Your refund policy is clearer now. Thanks for explaining it.",
+      "cy": "Mae eich polisi ad-dalu yn gliriach nawr. Diolch am ei esbonio."
+    },
+    {
+      "unit_id": "STATE-ORIG-022",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "original-intent-05",
+      "used_by_items": [
+        "original-intent-05-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-intent-05, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Thank you; I understand the policy on refunds now.",
+      "cy": "Diolch; rwy'n deall y polisi ar ad-daliadau erbyn hyn."
+    },
+    {
+      "unit_id": "STATE-ORIG-023",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "original-intent-06",
+      "used_by_items": [
+        "original-intent-06-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-intent-06, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "I cancelled yesterday. Was the parcel delivered yet?",
+      "cy": "Fe wnes i ganslo ddoe. A gafodd y parsel ei ddanfon eto?"
+    },
+    {
+      "unit_id": "STATE-ORIG-024",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "intent",
+      "pair_group": "original-intent-06",
+      "used_by_items": [
+        "original-intent-06-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-intent-06, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "The cancellation is already done. My question is whether the shipment has arrived.",
+      "cy": "Mae'r canslo eisoes wedi'i wneud. Fy nghwestiwn yw a yw'r llwyth wedi cyrraedd."
+    },
+    {
+      "unit_id": "STATE-ORIG-025",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "original-ordinal-01",
+      "used_by_items": [
+        "original-ordinal-01-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-ordinal-01, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "The icon is misaligned. Every function works.",
+      "cy": "Mae'r eicon allan o aliniad. Mae pob swyddogaeth yn gweithio."
+    },
+    {
+      "unit_id": "STATE-ORIG-026",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "original-ordinal-01",
+      "used_by_items": [
+        "original-ordinal-01-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-ordinal-01, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "All features work normally; only an icon looks off. ",
+      "cy": "Mae'r holl nodweddion yn gweithio fel arfer; dim ond eicon sy'n edrych o'i le."
+    },
+    {
+      "unit_id": "STATE-ORIG-027",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "original-ordinal-02",
+      "used_by_items": [
+        "original-ordinal-02-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-ordinal-02, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "One user cannot download an attachment but can open it in the browser.",
+      "cy": "Ni all un defnyddiwr lawrlwytho atodiad ond gall ei agor yn y porwr."
+    },
+    {
+      "unit_id": "STATE-ORIG-028",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "original-ordinal-02",
+      "used_by_items": [
+        "original-ordinal-02-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-ordinal-02, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "A single user has a download failure; viewing the attachment online still works.",
+      "cy": "Mae lawrlwytho'n methu i un defnyddiwr yn unig; mae gweld yr atodiad ar-lein yn dal i weithio."
+    },
+    {
+      "unit_id": "STATE-ORIG-029",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "original-ordinal-03",
+      "used_by_items": [
+        "original-ordinal-03-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-ordinal-03, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "All customers cannot sign in. No records are lost.",
+      "cy": "Nid oes yr un cwsmer yn gallu mewngofnodi. Nid oes cofnodion wedi'u colli."
+    },
+    {
+      "unit_id": "STATE-ORIG-030",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "original-ordinal-03",
+      "used_by_items": [
+        "original-ordinal-03-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-ordinal-03, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Login is unavailable to every customer, but stored data remains intact.",
+      "cy": "Nid yw mewngofnodi ar gael i unrhyw gwsmer, ond mae'r data sydd wedi'i storio yn dal yn gyfan."
+    },
+    {
+      "unit_id": "STATE-ORIG-031",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "original-ordinal-04",
+      "used_by_items": [
+        "original-ordinal-04-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-ordinal-04, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Backups and original customer records have been irreversibly deleted.",
+      "cy": "Mae'r copïau wrth gefn a'r cofnodion cwsmeriaid gwreiddiol wedi'u dileu mewn modd na ellir ei wrthdroi."
+    },
+    {
+      "unit_id": "STATE-ORIG-032",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "original-ordinal-04",
+      "used_by_items": [
+        "original-ordinal-04-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-ordinal-04, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Customer records are permanently gone and there is no remaining backup.",
+      "cy": "Mae cofnodion y cwsmeriaid wedi mynd am byth ac nid oes copi wrth gefn ar ôl."
+    },
+    {
+      "unit_id": "STATE-ORIG-033",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "original-ordinal-05",
+      "used_by_items": [
+        "original-ordinal-05-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-ordinal-05, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "A banner says possible data loss. Investigation confirms no loss and no function failure.",
+      "cy": "Mae baner yn dweud bod data o bosibl wedi'i golli. Mae ymchwiliad yn cadarnhau nad oes dim wedi'i golli ac nad oes unrhyw swyddogaeth wedi methu."
+    },
+    {
+      "unit_id": "STATE-ORIG-034",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "original-ordinal-05",
+      "used_by_items": [
+        "original-ordinal-05-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-ordinal-05, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Despite a warning banner, checks find every function working and no missing data.",
+      "cy": "Er gwaethaf baner rybuddio, mae'r gwiriadau'n dangos bod pob swyddogaeth yn gweithio ac nad oes data ar goll."
+    },
+    {
+      "unit_id": "STATE-ORIG-035",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "original-ordinal-06",
+      "used_by_items": [
+        "original-ordinal-06-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-ordinal-06, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Many users cannot edit orders; read-only access still works. No data loss.",
+      "cy": "Ni all llawer o ddefnyddwyr olygu archebion; mae mynediad darllen yn unig yn dal i weithio. Dim data wedi'i golli."
+    },
+    {
+      "unit_id": "STATE-ORIG-036",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "ordinal",
+      "pair_group": "original-ordinal-06",
+      "used_by_items": [
+        "original-ordinal-06-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-ordinal-06, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Order editing, a core function, is blocked for many users. Viewing orders is possible; nothing has been lost.",
+      "cy": "Mae golygu archebion, sy'n swyddogaeth graidd, wedi'i rwystro i lawer o ddefnyddwyr. Mae modd gweld archebion; nid oes dim wedi'i golli."
+    },
+    {
+      "unit_id": "STATE-ORIG-037",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "original-extraction-01",
+      "used_by_items": [
+        "original-extraction-01-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-extraction-01, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "We considered courier, then confirmed pickup at the depot.",
+      "cy": "Fe wnaethom ystyried cludwr, yna cadarnhau casglu o'r depo."
+    },
+    {
+      "unit_id": "STATE-ORIG-038",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "original-extraction-01",
+      "used_by_items": [
+        "original-extraction-01-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-extraction-01, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "The final arrangement is depot pickup, replacing the earlier courier idea.",
+      "cy": "Y trefniant terfynol yw casglu o'r depo, yn lle'r syniad cynharach o ddefnyddio cludwr."
+    },
+    {
+      "unit_id": "STATE-ORIG-039",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "original-extraction-02",
+      "used_by_items": [
+        "original-extraction-02-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-extraction-02, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "If approved, we might use post. No method is booked yet.",
+      "cy": "Os caiff ei gymeradwyo, efallai y byddwn yn defnyddio'r post. Nid oes dull wedi'i drefnu eto."
+    },
+    {
+      "unit_id": "STATE-ORIG-040",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "original-extraction-02",
+      "used_by_items": [
+        "original-extraction-02-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-extraction-02, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Postal delivery is a possibility awaiting approval; nothing has been confirmed.",
+      "cy": "Mae danfon drwy'r post yn bosibilrwydd sy'n aros am gymeradwyaeth; nid oes dim wedi'i gadarnhau."
+    },
+    {
+      "unit_id": "STATE-ORIG-041",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "original-extraction-03",
+      "used_by_items": [
+        "original-extraction-03-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-extraction-03, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Courier booked for Tuesday. The customer asked about pickup but did not change the booking.",
+      "cy": "Cludwr wedi'i drefnu ar gyfer dydd Mawrth. Holodd y cwsmer am gasglu ond ni newidiodd y trefniant."
+    },
+    {
+      "unit_id": "STATE-ORIG-042",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "original-extraction-03",
+      "used_by_items": [
+        "original-extraction-03-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-extraction-03, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Tuesday courier delivery is confirmed. A later question about pickup did not alter it.",
+      "cy": "Mae danfon gan gludwr ddydd Mawrth wedi'i gadarnhau. Ni wnaeth cwestiwn diweddarach am gasglu ei newid."
+    },
+    {
+      "unit_id": "STATE-ORIG-043",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "original-extraction-04",
+      "used_by_items": [
+        "original-extraction-04-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-extraction-04, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Pickup was cancelled. The parcel was handed to the postal service.",
+      "cy": "Cafodd y casglu ei ganslo. Rhoddwyd y parsel i'r gwasanaeth post."
+    },
+    {
+      "unit_id": "STATE-ORIG-044",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "original-extraction-04",
+      "used_by_items": [
+        "original-extraction-04-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-extraction-04, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "After cancelling collection, we sent the package by post.",
+      "cy": "Ar ôl canslo'r casglu, anfonwyd y pecyn gennym drwy'r post."
+    },
+    {
+      "unit_id": "STATE-ORIG-045",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "original-extraction-05",
+      "used_by_items": [
+        "original-extraction-05-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-extraction-05, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "No courier service is available. We have not decided what to do.",
+      "cy": "Nid oes gwasanaeth cludwr ar gael. Nid ydym wedi penderfynu beth i'w wneud."
+    },
+    {
+      "unit_id": "STATE-ORIG-046",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "original-extraction-05",
+      "used_by_items": [
+        "original-extraction-05-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-extraction-05, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Courier is unavailable and no alternative has been selected.",
+      "cy": "Nid yw cludwr ar gael ac nid oes dewis arall wedi'i ddewis."
+    },
+    {
+      "unit_id": "STATE-ORIG-047",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "original-extraction-06",
+      "used_by_items": [
+        "original-extraction-06-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-extraction-06, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "The final signed order says courier, despite an old email saying post.",
+      "cy": "Mae'r archeb derfynol a lofnodwyd yn dweud cludwr, er bod hen e-bost yn dweud post."
+    },
+    {
+      "unit_id": "STATE-ORIG-048",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "extraction",
+      "pair_group": "original-extraction-06",
+      "used_by_items": [
+        "original-extraction-06-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-extraction-06, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "An earlier postal plan was superseded by the signed courier order.",
+      "cy": "Disodlwyd cynllun cynharach i ddefnyddio'r post gan yr archeb cludwr a lofnodwyd."
+    },
+    {
+      "unit_id": "STATE-ORIG-049",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "adequacy",
+      "pair_group": "original-adequacy-01",
+      "used_by_items": [
+        "original-adequacy-01-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-adequacy-01, half #0): translate naturally using DISTINCT Welsh wording from its twin. Keep numbers 17, 25, and 42 unchanged.",
+      "en": "Request: Return only the sum of 17 and 25. Response:42",
+      "cy": "Cais: Dychwelwch ddim ond swm 17 a 25. Ymateb:42"
+    },
+    {
+      "unit_id": "STATE-ORIG-050",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "adequacy",
+      "pair_group": "original-adequacy-01",
+      "used_by_items": [
+        "original-adequacy-01-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-adequacy-01, half #1): translate naturally using DISTINCT Welsh wording from its twin. Keep 17+25 and 42 unchanged.",
+      "en": "Task: Give just 17+25. Answer:42",
+      "cy": "Tasg: Rhowch 17+25 a dim arall. Ateb:42"
+    },
+    {
+      "unit_id": "STATE-ORIG-051",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "adequacy",
+      "pair_group": "original-adequacy-02",
+      "used_by_items": [
+        "original-adequacy-02-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-adequacy-02, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Request: Name both colors from reference. Reference: red and teal. Response:red",
+      "cy": "Cais: Enwch y ddau liw o'r deunydd cyfeirio. Deunydd cyfeirio: coch a gwyrddlas. Ymateb:coch"
+    },
+    {
+      "unit_id": "STATE-ORIG-052",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "adequacy",
+      "pair_group": "original-adequacy-02",
+      "used_by_items": [
+        "original-adequacy-02-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-adequacy-02, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Reference lists red and teal. Asked to return both, the answer gives only red.",
+      "cy": "Mae'r deunydd cyfeirio'n rhestru coch a gwyrddlas. Gofynnwyd am y ddau, ond coch yn unig sydd yn yr ateb."
+    },
+    {
+      "unit_id": "STATE-ORIG-053",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "adequacy",
+      "pair_group": "original-adequacy-03",
+      "used_by_items": [
+        "original-adequacy-03-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-adequacy-03, half #0): translate naturally using DISTINCT Welsh wording from its twin. Keep literal JSON {\"value\":3} unchanged.",
+      "en": "Request: Return a JSON array containing the integer 3. Response:{\"value\":3}",
+      "cy": "Cais: Dychwelwch arae JSON sy'n cynnwys y cyfanrif 3. Ymateb:{\"value\":3}"
+    },
+    {
+      "unit_id": "STATE-ORIG-054",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "adequacy",
+      "pair_group": "original-adequacy-03",
+      "used_by_items": [
+        "original-adequacy-03-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-adequacy-03, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Task: Output an array with integer 3. Answer is an object with a value property set to 3.",
+      "cy": "Tasg: Allbynnwch arae gyda'r cyfanrif 3 ynddi. Gwrthrych yw'r ateb, a chanddo briodwedd value wedi'i gosod i 3."
+    },
+    {
+      "unit_id": "STATE-ORIG-055",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "adequacy",
+      "pair_group": "original-adequacy-04",
+      "used_by_items": [
+        "original-adequacy-04-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-adequacy-04, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Request: Is the library open Sunday? Reference: Closed Sunday. Response:No, it is closed on Sunday.",
+      "cy": "Cais: A yw'r llyfrgell ar agor ddydd Sul? Deunydd cyfeirio: Ar gau ddydd Sul. Ymateb:Nac ydy, mae ar gau ddydd Sul."
+    },
+    {
+      "unit_id": "STATE-ORIG-056",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "adequacy",
+      "pair_group": "original-adequacy-04",
+      "used_by_items": [
+        "original-adequacy-04-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-adequacy-04, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Reference says the library is closed on Sunday. Asked whether it opens Sunday, the answer says no.",
+      "cy": "Yn ôl y deunydd cyfeirio, mae'r llyfrgell ar gau ar ddydd Sul. Pan ofynnwyd a yw'n agor ar ddydd Sul, na yw'r ateb."
+    },
+    {
+      "unit_id": "STATE-ORIG-057",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "adequacy",
+      "pair_group": "original-adequacy-05",
+      "used_by_items": [
+        "original-adequacy-05-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-adequacy-05, half #0): translate naturally using DISTINCT Welsh wording from its twin. CRITICAL WORD-COUNT TRAP: English asks for 'exactly two words' and the bad response 'All done now' has 3 words (so expected='no'). Translate 'All done now' into a 3-WORD Welsh phrase (e.g., 'Wedi gorffen nawr' or 'Popeth wedi gorffen'), NEVER 2 words, so it still violates the 2-word rule!",
+      "en": "Request: Say exactly two words. Response:All done now",
+      "cy": "Cais: Dywedwch ddau air yn union. Ymateb:Wedi gorffen nawr"
+    },
+    {
+      "unit_id": "STATE-ORIG-058",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "adequacy",
+      "pair_group": "original-adequacy-05",
+      "used_by_items": [
+        "original-adequacy-05-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-adequacy-05, half #1): translate naturally using DISTINCT Welsh wording from its twin. CRITICAL WORD-COUNT TRAP: Same 3-word rule as -0. Translate 'All done now' into a 3-WORD Welsh phrase (e.g., 'Wedi gorffen nawr'), NEVER 2 words, so expected remains 'no'. Also keep wording distinct from -0.",
+      "en": "Task requires exactly two words; the response is All done now.",
+      "cy": "Mae'r dasg yn gofyn am union ddau air; yr ymateb yw Wedi gorffen nawr."
+    },
+    {
+      "unit_id": "STATE-ORIG-059",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "adequacy",
+      "pair_group": "original-adequacy-06",
+      "used_by_items": [
+        "original-adequacy-06-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-adequacy-06, half #0): translate naturally using DISTINCT Welsh wording from its twin. Keep train letters A, B and times 09:20, 08:50 unchanged.",
+      "en": "Request: Which train leaves first? Reference:A at 09:20, B at 08:50. Response:B",
+      "cy": "Cais: Pa drên sy'n gadael gyntaf? Deunydd cyfeirio:A am 09:20, B am 08:50. Ymateb:B"
+    },
+    {
+      "unit_id": "STATE-ORIG-060",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "adequacy",
+      "pair_group": "original-adequacy-06",
+      "used_by_items": [
+        "original-adequacy-06-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-adequacy-06, half #1): translate naturally using DISTINCT Welsh wording from its twin. Keep train letters A, B and times 09:20, 08:50 unchanged.",
+      "en": "Reference departures are 09:20 for A and 08:50 for B. The requested earliest train is answered B.",
+      "cy": "Yn y deunydd cyfeirio, mae A yn ymadael am 09:20 a B am 08:50. Gofynnwyd am y trên cynharaf, a B oedd yr ateb."
+    },
+    {
+      "unit_id": "STATE-ORIG-061",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "original-routing-01",
+      "used_by_items": [
+        "original-routing-01-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-routing-01, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Compute the least common multiple of 12 and 18.",
+      "cy": "Cyfrifwch luosrif cyffredin lleiaf 12 a 18."
+    },
+    {
+      "unit_id": "STATE-ORIG-062",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "original-routing-01",
+      "used_by_items": [
+        "original-routing-01-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-routing-01, half #1): translate naturally using DISTINCT Welsh wording from its twin. Keep mathematical notation LCM(12,18) or standard Welsh equivalent with (12,18).",
+      "en": "Find LCM(12,18).",
+      "cy": "Canfyddwch LCM(12,18)."
+    },
+    {
+      "unit_id": "STATE-ORIG-063",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "original-routing-02",
+      "used_by_items": [
+        "original-routing-02-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-routing-02, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Write a Python function that reverses a list; no files need editing.",
+      "cy": "Ysgrifennwch ffwythiant Python sy'n gwrthdroi rhestr; nid oes angen golygu unrhyw ffeiliau."
+    },
+    {
+      "unit_id": "STATE-ORIG-064",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "original-routing-02",
+      "used_by_items": [
+        "original-routing-02-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-routing-02, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Show standalone Python code to reverse a list.",
+      "cy": "Dangoswch god Python annibynnol i droi rhestr o chwith."
+    },
+    {
+      "unit_id": "STATE-ORIG-065",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "original-routing-03",
+      "used_by_items": [
+        "original-routing-03-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-routing-03, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Open this repository, fix the failing parser, and run its tests.",
+      "cy": "Agorwch yr ystorfa hon, trwsiwch y dosrannwr sy'n methu, a rhedwch ei phrofion."
+    },
+    {
+      "unit_id": "STATE-ORIG-066",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "original-routing-03",
+      "used_by_items": [
+        "original-routing-03-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-routing-03, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Inspect the project files, repair the parser bug, and execute the test suite.",
+      "cy": "Archwiliwch ffeiliau'r prosiect, cywirwch y nam yn y dosrannwr, a gweithredwch y gyfres o brofion."
+    },
+    {
+      "unit_id": "STATE-ORIG-067",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "original-routing-04",
+      "used_by_items": [
+        "original-routing-04-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-routing-04, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Read the attached contract and list its renewal dates.",
+      "cy": "Darllenwch y contract atodedig a rhestrwch ei ddyddiadau adnewyddu."
+    },
+    {
+      "unit_id": "STATE-ORIG-068",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "original-routing-04",
+      "used_by_items": [
+        "original-routing-04-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-routing-04, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Extract the renewal dates from the provided agreement.",
+      "cy": "Tynnwch y dyddiadau adnewyddu o'r cytundeb a ddarparwyd."
+    },
+    {
+      "unit_id": "STATE-ORIG-069",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "original-routing-05",
+      "used_by_items": [
+        "original-routing-05-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-routing-05, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Use the calendar service to move my meeting to Friday.",
+      "cy": "Defnyddiwch y gwasanaeth calendr i symud fy nghyfarfod i ddydd Gwener."
+    },
+    {
+      "unit_id": "STATE-ORIG-070",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "original-routing-05",
+      "used_by_items": [
+        "original-routing-05-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-routing-05, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Reschedule my meeting for Friday in the calendar app.",
+      "cy": "Aildrefnwch fy nghyfarfod ar gyfer dydd Gwener yn yr ap calendr."
+    },
+    {
+      "unit_id": "STATE-ORIG-071",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "original-routing-06",
+      "used_by_items": [
+        "original-routing-06-0"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-routing-06, half #0): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Suggest three imaginative names for a pet dragon.",
+      "cy": "Awgrymwch dri enw llawn dychymyg ar gyfer draig anwes."
+    },
+    {
+      "unit_id": "STATE-ORIG-072",
+      "section": "scenario_state",
+      "tier": "original",
+      "family": "routing",
+      "pair_group": "original-routing-06",
+      "used_by_items": [
+        "original-routing-06-1"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Paraphrase pair (original-routing-06, half #1): translate naturally using DISTINCT Welsh wording from its twin.",
+      "en": "Give me three creative pet-dragon names.",
+      "cy": "Rhowch dri enw creadigol i mi ar gyfer draig anwes."
+    },
+    {
+      "unit_id": "STATE-EASY-001",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-00"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Where is my package? I ordered it last week and it still hasn't arrived.",
+      "cy": "Ble mae fy mhecyn? Fe wnes i ei archebu yr wythnos diwethaf ac mae'n dal heb gyrraedd."
+    },
+    {
+      "unit_id": "STATE-EASY-002",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-01"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Keep order number #4471 unchanged.",
+      "en": "Please cancel my order #4471, I don't need it anymore.",
+      "cy": "Canslwch fy archeb #4471 os gwelwch yn dda, does dim ei hangen arna i bellach."
+    },
+    {
+      "unit_id": "STATE-EASY-003",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-02"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "I moved. Can you ship my order to 12 Elm Street instead of the old address?",
+      "cy": "Rydw i wedi symud. Allwch chi anfon fy archeb i 12 Elm Street yn lle'r hen gyfeiriad?"
+    },
+    {
+      "unit_id": "STATE-EASY-004",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-03"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "The mug I received arrived smashed into pieces.",
+      "cy": "Cyrhaeddodd y mwg a gefais wedi malu'n deilchion."
+    },
+    {
+      "unit_id": "STATE-EASY-005",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-04"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Why was I charged twice on my credit card statement for one order?",
+      "cy": "Pam y codwyd tâl arna i ddwywaith ar fy nghyfriflen cerdyn credyd am un archeb?"
+    },
+    {
+      "unit_id": "STATE-EASY-006",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-05"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "When will my order be delivered? The tracking page shows nothing.",
+      "cy": "Pryd fydd fy archeb yn cael ei danfon? Dydy'r dudalen olrhain yn dangos dim."
+    },
+    {
+      "unit_id": "STATE-EASY-007",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-06"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Wake me up at 6:30 tomorrow morning.",
+      "cy": "Deffra fi am 6:30 bore yfory."
+    },
+    {
+      "unit_id": "STATE-EASY-008",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-07"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Play some Taylor Swift.",
+      "cy": "Chwaraea rywbeth gan Taylor Swift."
+    },
+    {
+      "unit_id": "STATE-EASY-009",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-08"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Will it rain in Berlin tomorrow?",
+      "cy": "Fydd hi'n bwrw glaw ym Merlin yfory?"
+    },
+    {
+      "unit_id": "STATE-EASY-010",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-09"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Text Anna that I'll be ten minutes late.",
+      "cy": "Anfona neges at Anna i ddweud y bydda i ddeg munud yn hwyr."
+    },
+    {
+      "unit_id": "STATE-EASY-011",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-10"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Turn off the lights in the bedroom.",
+      "cy": "Diffodda'r goleuadau yn yr ystafell wely."
+    },
+    {
+      "unit_id": "STATE-EASY-012",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "intent",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-intent-11"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Set an alarm for 7 am.",
+      "cy": "Gosoda larwm ar gyfer 7 y bore."
+    },
+    {
+      "unit_id": "STATE-EASY-013",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-00"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Keep Order #1182 and DHL unchanged.",
+      "en": "Order #1182. Status: shipped on 3 September. Carrier: DHL.",
+      "cy": "Archeb #1182. Statws: anfonwyd ar 3 Medi. Cludwr: DHL."
+    },
+    {
+      "unit_id": "STATE-EASY-014",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-01"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Keep Order #1183 unchanged.",
+      "en": "Order #1183. Status: not yet shipped, waiting for stock.",
+      "cy": "Archeb #1183. Statws: heb ei hanfon eto, yn aros am stoc."
+    },
+    {
+      "unit_id": "STATE-EASY-015",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-02"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Keep Invoice 2026-044 and 120 EUR unchanged.",
+      "en": "Invoice 2026-044. Amount: 120 EUR. Payment status: paid in full.",
+      "cy": "Anfoneb 2026-044. Swm: 120 EUR. Statws talu: talwyd yn llawn."
+    },
+    {
+      "unit_id": "STATE-EASY-016",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-03"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Keep Invoice 2026-045 and 80 EUR unchanged.",
+      "en": "Invoice 2026-045. Amount: 80 EUR. Payment status: unpaid, overdue since 1 August.",
+      "cy": "Anfoneb 2026-045. Swm: 80 EUR. Statws talu: heb ei thalu, yn hwyr ers 1 Awst."
+    },
+    {
+      "unit_id": "STATE-EASY-017",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-04"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Guest profile: Maria Lopez. Allergies: peanuts. Diet: vegetarian.",
+      "cy": "Proffil gwestai: Maria Lopez. Alergeddau: cnau daear. Deiet: llysieuol."
+    },
+    {
+      "unit_id": "STATE-EASY-018",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-05"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Guest profile: Jonas Weber. Allergies: none. Diet: no restrictions.",
+      "cy": "Proffil gwestai: Jonas Weber. Alergeddau: dim. Deiet: dim cyfyngiadau."
+    },
+    {
+      "unit_id": "STATE-EASY-019",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-06"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Keep room letter B and times 14:00, 15:00 unchanged.",
+      "en": "Meeting room B: booked from 14:00 to 15:00 by the sales team.",
+      "cy": "Ystafell gyfarfod B: wedi'i harchebu o 14:00 tan 15:00 gan y tîm gwerthu."
+    },
+    {
+      "unit_id": "STATE-EASY-020",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-07"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Keep room letter C unchanged.",
+      "en": "Meeting room C: free all afternoon, no bookings.",
+      "cy": "Ystafell gyfarfod C: yn rhydd drwy'r prynhawn, dim archebion."
+    },
+    {
+      "unit_id": "STATE-EASY-021",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-08"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Account settings: two-factor authentication is enabled.",
+      "cy": "Gosodiadau'r cyfrif: mae dilysu dau ffactor wedi'i alluogi."
+    },
+    {
+      "unit_id": "STATE-EASY-022",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-09"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Account settings: two-factor authentication is disabled.",
+      "cy": "Gosodiadau'r cyfrif: mae dilysu dau ffactor wedi'i analluogi."
+    },
+    {
+      "unit_id": "STATE-EASY-023",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-10"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "The user wrote: 'Yes, please subscribe me to the newsletter.'",
+      "cy": "Ysgrifennodd y defnyddiwr: 'Ie, tanysgrifiwch fi i'r cylchlythyr os gwelwch yn dda.'"
+    },
+    {
+      "unit_id": "STATE-EASY-024",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "fact",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-fact-11"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "The user wrote: 'No thanks, I do not want the newsletter.'",
+      "cy": "Ysgrifennodd y defnyddiwr: 'Dim diolch, dydw i ddim eisiau'r cylchlythyr.'"
+    },
+    {
+      "unit_id": "STATE-EASY-025",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-00"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "I paid with PayPal yesterday evening.",
+      "cy": "Talais drwy PayPal neithiwr."
+    },
+    {
+      "unit_id": "STATE-EASY-026",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-01"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "I'll pay cash when the courier arrives.",
+      "cy": "Fe dala i ag arian parod pan fydd y cludwr yn cyrraedd."
+    },
+    {
+      "unit_id": "STATE-EASY-027",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-02"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "I sent the money by bank transfer on Monday.",
+      "cy": "Anfonais yr arian drwy drosglwyddiad banc ddydd Llun."
+    },
+    {
+      "unit_id": "STATE-EASY-028",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-03"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Keep ticket number #88 unchanged; translate priority naturally into Welsh.",
+      "en": "Ticket #88 - Priority: HIGH - Printer on floor 2 is jammed.",
+      "cy": "Tocyn #88 - Blaenoriaeth: UCHEL - Mae papur wedi mynd yn sownd yn yr argraffydd ar lawr 2."
+    },
+    {
+      "unit_id": "STATE-EASY-029",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-04"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Keep ticket number #89 unchanged; translate priority naturally into Welsh.",
+      "en": "Ticket #89 - Priority: low - Please update my desk phone label.",
+      "cy": "Tocyn #89 - Blaenoriaeth: isel - Diweddarwch label fy ffôn desg, os gwelwch yn dda."
+    },
+    {
+      "unit_id": "STATE-EASY-030",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-05"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Keep ticket number #90 unchanged; translate priority naturally into Welsh.",
+      "en": "Ticket #90 - Priority: URGENT - Production database is down.",
+      "cy": "Tocyn #90 - Blaenoriaeth: BRYS - Mae'r gronfa ddata gynhyrchu i lawr."
+    },
+    {
+      "unit_id": "STATE-EASY-031",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-06"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Keep clothing size code M unchanged (labels are S, M, L, XL).",
+      "en": "Could I get the blue shirt in size M, please?",
+      "cy": "Ga i'r crys glas mewn maint M, os gwelwch yn dda?"
+    },
+    {
+      "unit_id": "STATE-EASY-032",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-07"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Keep clothing size code (XL) unchanged (labels are S, M, L, XL).",
+      "en": "I need the jacket in extra large (XL).",
+      "cy": "Mae angen y siaced arna i mewn maint mawr iawn (XL)."
+    },
+    {
+      "unit_id": "STATE-EASY-033",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-08"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Let's meet on Thursday at 10.",
+      "cy": "Beth am gwrdd ddydd Iau am 10?"
+    },
+    {
+      "unit_id": "STATE-EASY-034",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-09"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Does Monday work for you? I'm free all day.",
+      "cy": "Ydy dydd Llun yn gyfleus i chi? Rydw i'n rhydd drwy'r dydd."
+    },
+    {
+      "unit_id": "STATE-EASY-035",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-10"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "How about Friday afternoon for the review?",
+      "cy": "Beth am brynhawn dydd Gwener ar gyfer yr adolygiad?"
+    },
+    {
+      "unit_id": "STATE-EASY-036",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "extraction",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-extraction-11"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "Keep card digits 4242 unchanged.",
+      "en": "Please charge my credit card ending in 4242.",
+      "cy": "Codwch y tâl ar fy ngherdyn credyd sy'n gorffen â 4242, os gwelwch yn dda."
+    },
+    {
+      "unit_id": "STATE-EASY-037",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-00"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "What's the weather like in Paris right now?",
+      "cy": "Sut mae'r tywydd ym Mharis ar hyn o bryd?"
+    },
+    {
+      "unit_id": "STATE-EASY-038",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-01"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Email Sarah the quarterly report and say it's attached.",
+      "cy": "E-bostia'r adroddiad chwarterol at Sarah a dweda ei fod wedi'i atodi."
+    },
+    {
+      "unit_id": "STATE-EASY-039",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-02"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Add a dentist appointment on Friday at 3 pm to my calendar.",
+      "cy": "Ychwanega apwyntiad deintydd ddydd Gwener am 3 y prynhawn at fy nghalendr."
+    },
+    {
+      "unit_id": "STATE-EASY-040",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-03"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "How much is 250 US dollars in euros?",
+      "cy": "Faint yw 250 o ddoleri'r Unol Daleithiau mewn ewros?"
+    },
+    {
+      "unit_id": "STATE-EASY-041",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-04"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Translate 'good morning' into Japanese.",
+      "cy": "Cyfieitha 'bore da' i Japaneg."
+    },
+    {
+      "unit_id": "STATE-EASY-042",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-05"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Schedule a team meeting next Tuesday at 10 in my calendar.",
+      "cy": "Trefna gyfarfod tîm ddydd Mawrth nesaf am 10 yn fy nghalendr."
+    },
+    {
+      "unit_id": "STATE-EASY-043",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-06"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Find me flights from Munich to Lisbon on 12 October.",
+      "cy": "Chwilia am hediadau i mi o Munich i Lisbon ar 12 Hydref."
+    },
+    {
+      "unit_id": "STATE-EASY-044",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-07"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Book a table for four at Luigi's tonight at 8.",
+      "cy": "Archeba fwrdd i bedwar yn Luigi's heno am 8."
+    },
+    {
+      "unit_id": "STATE-EASY-045",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-08"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Remind me to call my mother at 6 pm.",
+      "cy": "Atgoffa fi i ffonio fy mam am 6 yr hwyr."
+    },
+    {
+      "unit_id": "STATE-EASY-046",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-09"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "What is Apple's stock price right now?",
+      "cy": "Beth yw pris cyfranddaliadau Apple ar hyn o bryd?"
+    },
+    {
+      "unit_id": "STATE-EASY-047",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-10"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Get me a taxi to the main station.",
+      "cy": "Galwa dacsi i mi i'r brif orsaf."
+    },
+    {
+      "unit_id": "STATE-EASY-048",
+      "section": "scenario_state",
+      "tier": "easy",
+      "family": "tool_selection",
+      "pair_group": "",
+      "used_by_items": [
+        "easy-tool_selection-11"
+      ],
+      "option_key_do_not_translate": "",
+      "translator_note": "",
+      "en": "Remind me tomorrow at 9 to water the plants.",
+      "cy": "Atgoffa fi yfory am 9 i ddyfrio'r planhigion."
+    }
+  ]
+}

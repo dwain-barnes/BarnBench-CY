@@ -1,0 +1,25 @@
+# SPDX-License-Identifier: MIT
+# Standalone GPU container for evaluating EryriLabs-Dewis-0.6B on BarnBench-CY via JevBench CLI
+FROM nvidia/cuda:12.4.1-base-ubuntu22.04
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    PYTHONUNBUFFERED=1 \
+    HF_HOME=/data_store/hf_cache \
+    PYTHONPATH=/barnbench/upstream_jevbench:/dewis
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        python3 python3-pip ca-certificates git \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN pip3 install --no-cache-dir \
+        torch --index-url https://download.pytorch.org/whl/cu124 \
+    && pip3 install --no-cache-dir \
+        "transformers>=4.51" "safetensors>=0.4" "huggingface_hub>=0.28" "numpy>=1.26"
+
+WORKDIR /barnbench
+COPY LICENSE README.md prepare_translation_pack.py rebuild_barnbench_cy.py serve_dewis_systemone.py run_barnbench_eval.py ./
+COPY upstream_jevbench/jevbench ./upstream_jevbench/jevbench
+COPY upstream_jevbench/datasets/public ./upstream_jevbench/datasets/public
+COPY datasets ./datasets
+
+CMD ["python3", "/barnbench/run_barnbench_eval.py"]
